@@ -1,0 +1,6 @@
+sensitivity: None
+fwhm: 118.0
+fom: None
+repeatability: 0.001118033988749871
+drift: {'drift_slope': 0.00040000000000004306, 'intercept': 1.3309}
+noise_std: 0.1768518876246586
